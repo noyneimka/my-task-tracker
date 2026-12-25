@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login-screen" class="screen">
+    <h1>Task Tracker</h1>
+    <p>Введите ключ доступа</p>
+    <input type="password" id="key-input" placeholder="SITE_KEY" autocomplete="off">
+    <button id="login-btn">Войти</button>
+    <p id="login-error" class="error"></p>
+  </div>
+
+  <div id="main-screen" class="screen hidden">
+    <header>
+      <h1>Мои задачи</h1>
+      <button id="logout-btn" class="small secondary">Выйти</button>
+    </header>
+
+    <section class="add-form">
+      <input type="text" id="task-title" placeholder="Название задачи">
+      <select id="task-type">
+        <option value="day">День</option>
+        <option value="week">Неделя</option>
+        <option value="month">Месяц</option>
+        <option value="year">Год</option>
+      </select>
+      <input type="date" id="task-deadline">
+      <button id="add-btn">Добавить</button>
+    </section>
+
+    <p id="status-msg" class="status"></p>
+
+    <section>
+      <h2>Активные</h2>
+      <ul id="active-tasks"></ul>
+    </section>
+
+    <section>
+      <h2>Выполненные</h2>
+      <ul id="done-tasks"></ul>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
