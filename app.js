@@ -1,5 +1,5 @@
 // ==== ВСТАВЬ СЮДА URL ИЗ APPS SCRIPT (шаг 5 части 2) ====
-const SCRIPT_URL = 'PASTE_YOUR_WEB_APP_URL_HERE';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxhSWgUPN1yGU5YvTwwueEdCGj8L4JH3RVJbBuEdjuQbvBqJRG6BJzrQQ52ZsBUeHUx/exec';
 
 // ===== API =====
 async function api(action, payload = {}) {
